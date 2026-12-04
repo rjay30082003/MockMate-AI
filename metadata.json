@@ -1,0 +1,10 @@
+{
+  "name": "MockMate AI",
+  "description": "AI-powered mock interview coach for MBA and PGDM students preparing for campus placements across Finance, Marketing, HR, Consulting, and Operations.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
